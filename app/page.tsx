@@ -1,5 +1,5 @@
 
-import MagiaDoJSX from '@/components/MagiaDoJSX/MagiaDoJSX'
+import MagiaDoJSX from '@/components/MagiaDoJSK/MagiaDoJSK'
 
 export default function page() {
   return (
