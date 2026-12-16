@@ -12,8 +12,8 @@ export default function TecnologiaCard({ tec }: { tec: Tecnologia }) {
   return (
     <div className="bg-white rounded-xl shadow-md p-4 flex flex-col items-center">
       <Image
-        src={'/tecnologias/${tec.image}'}
-        alt={'Logotipo ${tec.title}'}
+        src={`/tecnologias/${tec.image}`}
+        alt={`Logotipo ${tec.title}`}
         width={200}
         height={200}
       />
