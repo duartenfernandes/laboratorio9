@@ -1,7 +1,9 @@
-// deve importar o componente
 import Link from 'next/link'
 
-
-<Link href="/counter">
-    Counter
-</Link>
+export default function CounterPage() {
+  return (
+    <main>
+      <Link href="/counter">Counter</Link>
+    </main>
+  )
+}
