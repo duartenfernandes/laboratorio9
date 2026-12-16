@@ -1,4 +1,4 @@
-import Contador from '@/components/Contador/Contador'
+import Contador from '@/components/MagiaDoJSK/contador'
 
 export default function ContadorPage() {
   return (
