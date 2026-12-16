@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Link from 'next/link';
+import Relogio from '@/components/Relogio/Relogio'
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -30,6 +31,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             <Link href="/sobre">Sobre</Link>
             <Link href="/caracteristicas">Características</Link>
             <Link href="/tecnologias">Tecnologias</Link>
+            <Link href="/contador">Contador</Link>
+            <Link href="/input">Input</Link>
           </nav>
         </header>
         
@@ -37,7 +40,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           {children}
         </main>
         
-        <footer>DIW 2026</footer>
+        <footer>
+           DIW 2026 - <Relogio/>
+          </footer>
 
       </body>
     </html>

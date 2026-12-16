@@ -1,4 +1,4 @@
-import Image from 'next/image'
+/*import Image from 'next/image'
 import tecnologias from '@/app/data/tecnologias.json'
 
 export default function Tecnologias() {
@@ -32,4 +32,22 @@ export default function Tecnologias() {
             </div>
         </div>
     )
+}*/
+import tecnologias from '@/app/data/tecnologias.json'
+import TecnologiaCard, { Tecnologia } from '@/components/TecnologiaCard/TecnologiaCard'
+
+export default function Tecnologias() {
+  const lista: Tecnologia[] = tecnologias
+
+  return (
+    <div>
+      <h2 className="text-2xl font-bold mb-4">Tecnologias Exploradas</h2>
+
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        {lista.map((tec) => (
+          <TecnologiaCard key={tec.title} tec={tec} />
+        ))}
+      </div>
+    </div>
+  )
 }
