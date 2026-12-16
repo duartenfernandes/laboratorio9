@@ -5,7 +5,7 @@ import { useState, useEffect } from 'react'
 type Props = { title: string }
 
 export default function ContadorPersonalizado({ title }: Props) {
-  const chave = likes:${title}
+  const chave = 'likes:${title}'
   const [likes, setLikes] = useState(0)
 
   // Ler os likes guardados para este title
@@ -20,5 +20,5 @@ export default function ContadorPersonalizado({ title }: Props) {
     localStorage.setItem(chave, String(novo))
   }
 
-  return <button onClick={gostar}>👍 Like ({likes})</button>
+  return <button onClick={gostar}> Like ({likes})</button>
 }
