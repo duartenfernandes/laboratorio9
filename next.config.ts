@@ -7,6 +7,11 @@ const nextConfig: NextConfig = {
   },
   cacheComponents: true,
   partialPrefetching: true,
+  images: {
+    remotePatterns: [
+      { protocol: "https", hostname: "deisishop.pw.deisi.ulusofona.pt" },
+    ],
+  },
   turbopack: {
     rules: {
       "*.css": {
